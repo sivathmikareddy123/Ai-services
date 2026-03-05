@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Services Layout</title>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+        background: #ffffff;
+    }
+
+    .container {
+        width: 100%;
+        padding: 40px 60px;
+    }
+    .top-headings {
+        display: flex;
+        justify-content: space-between;
+        margin-bottom: 40px;
+    }
+
+    .heading {
+        width: 48%;
+    }
+
+    .heading h3 {
+        font-size: 20px;
+        font-weight: 500;
+        color: #333;
+        margin-bottom: 8px;
+        text-align: center;
+    }
+
+    .heading .line {
+        height: 4px;
+        background: #dadbda;
+        width: 100%;
+    }
+    .heading:hover .line{
+        background:#8bc34a;
+    }
+    .content {
+        margin-top: 80px;
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+    }
+
+    .image-box {
+        width: 30%;
+        margin-top: 40px;
+    }
+
+    .image-box img {
+        width: 80%;
+        height: auto;
+        transition: transform 0.4s ease;
+    }
+    .image-box img:hover{
+        transform:scale(1.03);
+    }
+    .text-box {
+        width: 32%;
+    }
+
+    .text-box ul {
+        list-style: disc;
+        padding-left: 20px;
+    }
+
+    .text-box ul li {
+        font-size: 18px;
+        color: #555;
+        margin-bottom: 14px;
+        line-height: 1.8;
+    }
+    .text-box ul li:hover{
+        color:blue;
+    }
+</style>
+</head>
+<body>
+
+<div class="container">
+    <div class="top-headings">
+        <div class="heading">
+            <h3>Hyperautomation Services</h3>
+            <div class="line"></div>
+        </div>
+        <div class="heading right">
+            <h3>Gen AI and Agentic AI Services</h3>
+            <div class="line"></div>
+        </div>
+    </div>
+
+    <div class="content">
+
+        <div class="image-box">
+            <img src="ai.png" alt="Automation Illustration">
+        </div>
+
+        <div class="text-box">
+            <ul>
+                <li>Consulting services</li>
+                <li>Agentic 'Try Outs' and POCs</li>
+                <li>Architecture frameworks</li>
+                <li>Center of Excellence (CoE) setup</li>
+                <li>Insights for business intelligence</li>
+                <li>Strategic alliances with leading platform OEMs</li>
+                <li>Change management</li>
+                <li>R&amp;D services</li>
+                <li>Migration services</li>
+                <li>Continuous improvement</li>
+            </ul>
+        </div>
+
+        <div class="text-box">
+            <ul>
+                <li>Process mining and discovery</li>
+                <li>Platform evaluation and selection</li>
+                <li>Opportunity identification</li>
+                <li>End-to-end managed services from discovery to deployment</li>
+                <li>Centralized IT support and enhancements</li>
+                <li>Governance</li>
+                <li>CoE incubation framework</li>
+                <li>Implementation services</li>
+                <li>Building reusable assets, toolkits and accelerators</li>
+                <li>Risk management and compliance</li>
+            </ul>
+        </div>
+    </div>
+</div>
+</body>
+</html>
